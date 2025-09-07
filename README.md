@@ -3,7 +3,7 @@ A simple command line tool to recover PCX images from very very old floppies, pr
 
 ## Problem
 
-Here is a file found in an old floppy dump:
+Here is a file found by Altomare in an old floppy dump:
 
 ```
 fred$ file REQUIN.PCX 
